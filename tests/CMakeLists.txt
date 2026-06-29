@@ -1,0 +1,6 @@
+add_executable(test_waveshaper unit/test_waveshaper.cpp)
+target_link_libraries(test_waveshaper PRIVATE CortexDSP::engine doctest::doctest)
+add_test(NAME UnitTest_WaveShaper       COMMAND test_waveshaper)
+add_test(NAME UnitTest_WaveShaper_Hard  COMMAND test_waveshaper -tc="HardClip*")
+add_test(NAME UnitTest_WaveShaper_Soft  COMMAND test_waveshaper -tc="SoftClip*")
+add_test(NAME UnitTest_Oversampler      COMMAND test_waveshaper -tc="Oversampler*")

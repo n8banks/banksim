@@ -1,0 +1,3 @@
+/Users/nathanhall/Audio Project/DemoProject/build/vst3_helpers/DemoProject/CMakeFiles/vst3_helper.dir
+/Users/nathanhall/Audio Project/DemoProject/build/vst3_helpers/DemoProject/CMakeFiles/edit_cache.dir
+/Users/nathanhall/Audio Project/DemoProject/build/vst3_helpers/DemoProject/CMakeFiles/rebuild_cache.dir
