@@ -17,10 +17,10 @@ class DelayLine {
             writeIndex_ = 0;
         }
  
-        void write (float val, int delaySampleNum) noexcept
+        void write (float val) noexcept
         {
             buffer_[writeIndex_] = val;
-            if(writeIndex_++ >= maxDelay_)
+            if(++writeIndex_ >= maxDelay_)
                 writeIndex_ = 0;
         }
 
